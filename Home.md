@@ -16,6 +16,8 @@ and import then
 import { Grid, GridItem, PH } from 'react-css-grider'
 ```
 
+***
+
 ### Scenarios
 
 Intro. I want to have 3 columns layout
@@ -30,13 +32,11 @@ Intro. I want to have 3 columns layout
 
 I. I want to have 16 columns layout
 
-
 ```jsx
 <Grid columns={16}>
     {/* add element like div * 16 */}
 </Grid>
 ```
-
 II. I want to have 6 column layout in my first container and 5 columns layout inside second
 
 ```jsx
