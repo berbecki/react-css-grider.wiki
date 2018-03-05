@@ -18,20 +18,36 @@ import { Grid, GridItem, PH } from 'react-css-grider'
 
 ### Scenarios
 
+Intro. I want to have 3 columns layout
+
+```jsx
+<Grid columns={3}>
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+</Grid>
+```
+
 I. I want to have 16 columns layout
 
 
 ```jsx
-<Grid columns={16}></Grid>
+<Grid columns={16}>
+    {/* add element like div * 16 */}
+</Grid>
 ```
 
 II. I want to have 6 column layout in my first container and 5 columns layout inside second
 
 ```jsx
 <div>
-   <Grid columns={6}></Grid>
+    <Grid columns={6}>
+        {/* add element like div * 6 */}
+    </Grid>
 </div>
 <div>
-   <Grid columns={5}></Grid>
+    <Grid columns={5}>
+        {/* add element like div * 5 */}
+    </Grid>
 </div>
 ```
