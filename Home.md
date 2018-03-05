@@ -52,3 +52,4 @@ A default column gap is equal 1rem. Notice: CSS Grid doesn't have any gap betwee
     </Grid>
 </div>
 ```
+This is awesome, you can have asymmetric columns. Even and odd - really awesome! You can have as many columns as you need at the moment and context.
