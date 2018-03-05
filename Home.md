@@ -21,7 +21,7 @@ import { Grid, GridItem, PH } from 'react-css-grider'
 ### Scenarios
 
 Intro. I want to have 3 columns layout
-
+![3 columns](https://www.dropbox.com/s/42ex88qklza1x2i/intro.png?raw=1)
 ```jsx
 <Grid columns={3}>
     <div>1</div>
