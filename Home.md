@@ -41,15 +41,16 @@ You can to declare any count of columns `columns={3}` as above or `columns={12}`
 ```
 #### II. I want to have 6 column layout in my first container and 5 columns layout inside second
 
+![4+3](https://www.dropbox.com/s/dimcbxegk6ajig1/ii_4-3.svg?raw=1)
 ```jsx
 <div>
-    <Grid columns={6}>
-        {/* add element like div * 6 */}
+    <Grid columns={4}>
+        {/* add element like div * 4 */}
     </Grid>
 </div>
 <div>
-    <Grid columns={5}>
-        {/* add element like div * 5 */}
+    <Grid columns={3}>
+        {/* add element like div * 3 */}
     </Grid>
 </div>
 ```
