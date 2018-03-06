@@ -30,6 +30,7 @@ import { Grid, GridItem, PH } from 'react-css-grider'
 </Grid>
 ```
 A default column gap is equal 1rem. Notice: CSS Grid doesn't have any gap between container and columns. Gap exists only between columns (and rows) - this is native implementation of CSS and nice to see, have and use it.
+You can to declare any count of columns `columns={3}` as above or `columns={12}`, `columns={24}` etc. Great!
 
 #### I. I want to have 16 columns layout
 
