@@ -54,4 +54,4 @@ You can to declare any count of columns `columns={3}` as above or `columns={12}`
     </Grid>
 </div>
 ```
-This is awesome, you can to have asymmetric columns in your app. Even and odd - really awesome! You can to have as many columns as you need at the moment and context.
+This is awesome, you can to have asymmetric columns in your app. Even and odd, without extending of the css grids mixins - really awesome! You can to have as many columns as you need at the moment and context because CSS Grid supports native `repeat(count, width)` _grid-remplate-columns_ CSS declaration.
